@@ -1,0 +1,19 @@
+I implemented the class system
+
+Paths/class - there will be fire (most offensive), water (balance between defense and sustain), earth (most defensive), wood (sustain + buff), dark (defense penetration), Illusion (debuffs), wild (can use all paths, but only two gu items instead of 3) 
+
+Fire > wood. Fire < All 
+
+Water > fire. Water < earth, wood 
+
+Earth > All, no range 
+
+Wood > water, illusion. Wood < fire 
+
+Dark = All 
+
+Illusion < All 
+
+Wild = All 
+
+and added a simple damage system. Have not added the GUI, nor have i completed the class skills nor killer moves, will add tommorow
